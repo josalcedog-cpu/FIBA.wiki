@@ -10,8 +10,10 @@ prevenir riesgos asociados a la contaminación atmosférica.
 ## Objetivos específicos
 ● Caracterizar las condiciones actuales de calidad del aire en el campus
 identificando contaminantes criterio, la variabilidad espacial y temporal.
+
 ● Fortalecer habilidades básicas en instrumentación y sensores, aprendiendo
 el funcionamiento, instalación y mantenimiento inicial de equipos de
 medición de calidad del aire.
+
 ● Establecer alertas tempranas y recomendaciones automáticas basadas en
 los niveles hallados de los contaminantes criterio (PM2.5, PM10)

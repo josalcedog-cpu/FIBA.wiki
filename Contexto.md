@@ -17,3 +17,7 @@ medición de calidad del aire.
 
 ● Establecer alertas tempranas y recomendaciones automáticas basadas en
 los niveles hallados de los contaminantes criterio (PM2.5, PM10)
+
+# Alcance
+
+El proyecto abarca el diseño y la implementación de una estación de monitoreo de calidad del aire basada en un ESP32, equipada con los sensores SPS30 y BME688 y una pantalla TFT para visualización en tiempo real. Incluye la adquisición, procesamiento y presentación local de datos ambientales clave, así como la transmisión inalámbrica para su almacenamiento o análisis externo. El alcance se centra en obtener mediciones continuas y confiables en entornos interiores, permitiendo evaluar niveles de material particulado y condiciones ambientales básicas, sin incluir calibraciones avanzadas, análisis epidemiológicos ni integración con redes oficiales de monitoreo.

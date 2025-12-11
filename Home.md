@@ -20,4 +20,6 @@ Una estación de monitoreo ambiental basada en ESP32 integra una pantalla TFT pa
 
 ## Poster
 
+## Baner
+
 ## Video de Youtube

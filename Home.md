@@ -19,7 +19,7 @@ Una estación de monitoreo ambiental basada en ESP32 integra una pantalla TFT pa
 - Sensores de bajo costo
 
 ## Poster
-
+![alt](https://github.com/josalcedog-cpu/FIBA/blob/main/Copia%20de%20Poster_TPI.pptx.png)
 ## Baner
 
 ## Video de Youtube

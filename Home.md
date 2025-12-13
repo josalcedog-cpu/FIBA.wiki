@@ -68,4 +68,4 @@ La siguiente tabla detalla el esquema de conexión entre el microcontrolador y l
 *(Espacio reservado para Banner)*
 
 ## Video de Youtube
-*(Espacio reservado para enlace de Video)*
+[Monitor Fiba](https://youtu.be/s9JaFywYBdY)
